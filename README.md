@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Nagoor JKN
 
-<!--
-**code-nagoor/code-nagoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Full Stack Developer
 
-Here are some ideas to get you started:
+I enjoy building modern web applications using React, Next.js, Node.js, and MongoDB.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- HTML
+- CSS
+- JavaScript
+- React
+- Next.js
+- Node.js
+- Express.js
+- MongoDB
+- MySQL
+
+## 🌐 Connect with me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/nagoor-mohideen07/
+- 💻 GitHub: https://github.com/code-nagoor
+- 📸 Instagram: https://www.instagram.com/nagoor_jkn/
+- 🌍 Portfolio: https://nagoorjkn.vercel.app/
+
+## 📫 Contact
+
+Email: nagoormhdn@gmail.com
+
+
